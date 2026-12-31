@@ -34,6 +34,7 @@ See [Inclusion Criteria](docs/inclusion-criteria.md) for the complete review sta
 
 Languages designed for AI agents to write, maintain, execute, or reason about software.
 
+- [AIL](https://github.com/ParsaESC/ail-lang) - An agent-first compiled language with compact diagnostics, checked effects and contracts, and built-in MCP and LSP servers.
 - [AILANG](https://github.com/sunholo-data/ailang) - A deterministic language with explicit effects and an AI-oriented toolchain for agent-authored programs.
 - [Codong](https://github.com/brettinhere/Codong) - A Go-transpiled language that limits common tasks to canonical forms intended to reduce agent choice.
 - [Faber Romanus](https://github.com/faberlang/faber) - A statically typed language for coding agents and human authors that compiles to Rust, TypeScript, Go, Swift and other targets.

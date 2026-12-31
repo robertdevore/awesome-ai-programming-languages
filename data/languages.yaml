@@ -164,6 +164,33 @@
       ]
     },
     {
+      "id": "ail",
+      "name": "AIL",
+      "aliases": [
+        "ail-lang"
+      ],
+      "repository_url": "https://github.com/ParsaESC/ail-lang",
+      "documentation_url": "https://github.com/ParsaESC/ail-lang/blob/main/docs/SPEC_1_0.md",
+      "description": "An agent-first compiled language with compact diagnostics, checked effects and contracts, and built-in MCP and LSP servers",
+      "primary_category": "agent-first",
+      "secondary_tags": [],
+      "classification": "standalone-language",
+      "ai_capabilities": [
+        "ai-assisted-authorship",
+        "verification"
+      ],
+      "execution_model": null,
+      "license": "Apache-2.0 OR MIT",
+      "maturity": "working compiler",
+      "archived": false,
+      "last_verified": "2026-12-31",
+      "evidence_urls": [
+        "https://github.com/ParsaESC/ail-lang",
+        "https://github.com/ParsaESC/ail-lang/blob/main/docs/SPEC_1_0.md",
+        "https://github.com/ParsaESC/ail-lang/blob/main/docs/MCP_SETUP.md"
+      ]
+    },
+    {
       "id": "ailang",
       "name": "AILANG",
       "aliases": [],
