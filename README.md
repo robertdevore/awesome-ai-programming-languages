@@ -80,6 +80,7 @@ Languages with constructs for agent execution, tools, workflows, state, capabili
 Languages centered on correctness, formal verification, machine-checkable contracts, structured editing, or safer execution.
 
 - [Aver](https://github.com/jasisz/aver) - A contract-oriented language designed to make agent-authored behavior mechanically checkable.
+- [BAIFAI](https://github.com/tommac/baifai) - A typed, pure functional language with contracts and tracked effects whose strict build refuses modules it cannot prove total.
 - [Bend 2](https://github.com/bendlang/bend) - A proof-oriented language that checks program properties intended to prevent common AI-generated mistakes.
 - [BHC/hx](https://github.com/arcanist-sh/hx) - An experimental verified language stack combining an agent-facing syntax with a capability-aware compiler.
 - [Cohesive](https://github.com/cohesivesystems/cohesive) - A specification- and contract-oriented language for producing checkable agent-authored programs.
