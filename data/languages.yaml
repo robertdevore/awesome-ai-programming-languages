@@ -1321,6 +1321,30 @@
       ]
     },
     {
+      "id": "baifai",
+      "name": "BAIFAI",
+      "aliases": [],
+      "repository_url": "https://github.com/tommac/baifai",
+      "documentation_url": "https://baifai.dev/",
+      "description": "A typed, pure functional language with contracts and tracked effects whose strict build refuses modules it cannot prove total",
+      "primary_category": "verified-agent-safe",
+      "secondary_tags": [],
+      "classification": "standalone-language",
+      "ai_capabilities": [
+        "ai-assisted-authorship",
+        "verification"
+      ],
+      "execution_model": null,
+      "license": "MIT",
+      "maturity": "working compiler",
+      "archived": false,
+      "last_verified": "2026-12-31",
+      "evidence_urls": [
+        "https://github.com/tommac/baifai",
+        "https://baifai.dev/docs/guide/"
+      ]
+    },
+    {
       "id": "bend",
       "name": "Bend 2",
       "aliases": [],
