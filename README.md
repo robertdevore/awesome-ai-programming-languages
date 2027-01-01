@@ -45,6 +45,7 @@ Languages designed for AI agents to write, maintain, execute, or reason about so
 - [Mog](https://github.com/voltropy/mog) - A compact statically typed language with flat operators and host-granted capabilities.
 - [NERD](https://github.com/Nerd-Lang/nerd-lang-core) - An intermediate language for machine authorship with English keywords, structured diagnostics, and model and MCP primitives.
 - [Tacit](https://github.com/weetster/tacit) - A compiled language with a constrained, regular surface intended for reliable LLM generation.
+- [WATT](https://github.com/sendanor/watt) - A WAT-based language for agent-authored code that compiles to standard WebAssembly and supports semantic types, independent test suites, and contracts.
 - [With](https://github.com/withlang-dev/with) - A typed language designed around explicit context and predictable agent-generated code.
 - [X07](https://github.com/x07lang/x07) - A language whose canonical JSON AST and patch-based edits support structured program generation by agents.
 

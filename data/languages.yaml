@@ -414,6 +414,34 @@
       ]
     },
     {
+      "id": "watt",
+      "name": "WATT",
+      "aliases": [
+        "WebAssembly Typed Text"
+      ],
+      "repository_url": "https://github.com/sendanor/watt",
+      "documentation_url": "https://github.com/sendanor/watt/blob/develop/README.md",
+      "description": "A WAT-based language for agent-authored code that compiles to standard WebAssembly and supports semantic types, independent test suites, and contracts",
+      "primary_category": "agent-first",
+      "secondary_tags": [],
+      "classification": "standalone-language",
+      "ai_capabilities": [
+        "ai-assisted-authorship"
+      ],
+      "execution_model": "WebAssembly",
+      "license": "MIT",
+      "maturity": "working compiler",
+      "archived": false,
+      "last_verified": "2027-01-01",
+      "evidence_urls": [
+        "https://github.com/sendanor/watt",
+        "https://github.com/sendanor/watt/blob/develop/LICENSE",
+        "https://github.com/sendanor/watt/blob/develop/bootstrap/agent.md",
+        "https://github.com/sendanor/watt/blob/develop/bootstrap/mcp.md",
+        "https://github.com/sendanor/watt/blob/develop/examples/agent/checks.watt"
+      ]
+    },
+    {
       "id": "with",
       "name": "With",
       "aliases": [],
