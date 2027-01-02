@@ -1297,6 +1297,32 @@
       ]
     },
     {
+      "id": "arc",
+      "name": "Arc",
+      "aliases": [],
+      "repository_url": "https://github.com/Archee-Studio/arc",
+      "documentation_url": "https://github.com/Archee-Studio/arc/blob/main/docs/language.md",
+      "description": "A declarative language for mechanical parts that checks units, fits and stated rules in designs written by people or coding agents",
+      "primary_category": "verified-agent-safe",
+      "secondary_tags": [],
+      "classification": "standalone-language",
+      "ai_capabilities": [
+        "ai-assisted-authorship",
+        "verification"
+      ],
+      "execution_model": null,
+      "license": "Apache-2.0",
+      "maturity": "early implementation",
+      "archived": false,
+      "last_verified": "2027-01-02",
+      "evidence_urls": [
+        "https://github.com/Archee-Studio/arc",
+        "https://github.com/Archee-Studio/arc/blob/main/docs/language.md",
+        "https://github.com/Archee-Studio/arc/blob/main/docs/cli.md",
+        "https://github.com/Archee-Studio/arc/blob/main/docs/known.md"
+      ]
+    },
+    {
       "id": "aver",
       "name": "Aver",
       "aliases": [],
